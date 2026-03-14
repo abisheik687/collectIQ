@@ -143,7 +143,7 @@ No placeholders - production-ready code."
 
 ```powershell
 # Replace YOUR-USERNAME with your actual GitHub username
-git remote add origin https://github.com/YOUR-USERNAME/collectIQ.git
+git remote add origin https://github.com/abisheik687/collectIQ.git
 git branch -M main
 git push -u origin main
 ```
@@ -162,7 +162,7 @@ Visit your repo and confirm you see:
 ### Minimum Submission
 
 ✅ **GitHub Repository URL**
-   - Example: https://github.com/YOUR-USERNAME/collectIQ
+   - Example: https://github.com/abisheik687/collectIQ
 
 ✅ **README.md** (already created - comprehensive)
 

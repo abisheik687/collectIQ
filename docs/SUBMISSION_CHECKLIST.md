@@ -103,7 +103,7 @@ All 8 core capabilities implemented:
 
 ```powershell
 # Replace YOUR-USERNAME with your GitHub username
-git remote add origin https://github.com/YOUR-USERNAME/collectIQ.git
+git remote add origin https://github.com/abisheik687/collectIQ.git
 git branch -M main
 git push -u origin main
 ```
@@ -131,7 +131,7 @@ Edit line 1 to include badge:
 ```markdown
 # CollectIQ - AI-Powered DCA Management Platform
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/YOUR-USERNAME/collectIQ)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/abisheik687/collectIQ)
 ```
 
 Commit and push:
@@ -146,7 +146,7 @@ git push
 Add text:
 ```
 GitHub Repository:
-https://github.com/YOUR-USERNAME/collectIQ
+https://github.com/abisheik687/collectIQ
 
 ✅ Complete source code
 ✅ ML models included
@@ -226,7 +226,7 @@ All production-ready with health checks, error handling, and comprehensive loggi
 
 ### Repository Details
 - **Name**: CollectIQ
-- **URL**: https://github.com/YOUR-USERNAME/collectIQ
+- **URL**: https://github.com/abisheik687/collectIQ
 - **Type**: Public
 - **Language**: TypeScript (52%), Python (30%), CSS (18%)
 

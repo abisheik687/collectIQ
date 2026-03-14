@@ -117,7 +117,7 @@ These features require all services running:
 **Best for hackathon judging**:
 
 ```powershell
-git remote add origin https://github.com/YOUR-USERNAME/collectIQ.git
+git remote add origin https://github.com/abisheik687/collectIQ.git
 git push -u origin main
 ```
 
@@ -181,7 +181,7 @@ Point browser to http://localhost:3000 and show:
 
 1. **Push to GitHub** (hasn't been done yet)
    ```powershell
-   git remote add origin https://github.com/YOUR-USERNAME/collectIQ.git
+   git remote add origin https://github.com/abisheik687/collectIQ.git
    git push -u origin main
    ```
 

@@ -88,7 +88,7 @@ graph TD
 ### Quick Start
 ```bash
 # Clone the repository
-git clone https://github.com/your-repo/collectiq.git
+git clone https://github.com/abisheik687/collectIQ.git
 
 # Start all services (Frontend, Backend, ML, Database, Redis)
 docker-compose up -d

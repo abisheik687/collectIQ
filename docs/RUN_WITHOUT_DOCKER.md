@@ -44,7 +44,7 @@ git add .
 git commit -m "feat: Complete CollectIQ Platform"
 
 # Create GitHub repo, then push
-git remote add origin https://github.com/YOUR-USERNAME/collectIQ.git
+git remote add origin https://github.com/abisheik687/collectIQ.git
 git push -u origin main
 ```
 
