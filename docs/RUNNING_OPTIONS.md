@@ -112,7 +112,7 @@ Instead of running live, record a walkthrough showing:
 ```powershell
 git add .
 git commit -m "chore: code formatting"
-git remote add origin https://github.com/YOUR-USERNAME/collectIQ.git
+git remote add origin https://github.com/abisheik687/collectIQ.git
 git push -u origin main
 ```
 

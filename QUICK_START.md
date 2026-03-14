@@ -100,7 +100,7 @@ Open browser: **http://localhost:3000**
   git commit -m "Initial commit: CollectIQ AI-Powered DCA Management Platform"
   
   # Create repo on GitHub, then:
-  git remote add origin https://github.com/YOUR-USERNAME/collectIQ.git
+  git remote add origin https://github.com/abisheik687/collectIQ.git
   git push -u origin main
   ```
 
